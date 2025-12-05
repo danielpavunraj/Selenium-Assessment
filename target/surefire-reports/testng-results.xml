@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-05T15:47:04 IST" name="Suite" finished-at="2025-12-05T15:48:04 IST" duration-ms="59777">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner@7fee8714]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2025-12-05T15:47:04 IST" name="Test" finished-at="2025-12-05T15:48:04 IST" duration-ms="59744">
+      <class name="testrunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:testrunner@7fee8714]" started-at="2025-12-05T15:47:04 IST" name="setUpClass" finished-at="2025-12-05T15:47:05 IST" duration-ms="615" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@3d615b2e]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner@7fee8714]" started-at="2025-12-05T15:47:05 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-12-05T15:47:20 IST" duration-ms="15175" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["user enter valid vehicle data"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Automobile Page"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner@7fee8714]" started-at="2025-12-05T15:47:20 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-12-05T15:47:32 IST" duration-ms="12381" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["user enter invalid vehicle data"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Automobile Page"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner@7fee8714]" started-at="2025-12-05T15:47:32 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-12-05T15:47:45 IST" duration-ms="13125" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["user enter valid truck vehicle data"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Truck Page"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner@7fee8714]" started-at="2025-12-05T15:47:45 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-12-05T15:48:04 IST" duration-ms="18340" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["user enter invalid vehicle data"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Truck Page"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:testrunner@7fee8714]" started-at="2025-12-05T15:48:04 IST" name="tearDownClass" finished-at="2025-12-05T15:48:04 IST" duration-ms="59" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- testrunner -->
+    </test> <!-- Test -->
+    <test started-at="2025-12-05T15:48:04 IST" name="Test1" finished-at="2025-12-05T15:48:04 IST" duration-ms="0">
+      <class name="utility.Report">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:utility.Report@66f57048]" started-at="2025-12-05T15:47:04 IST" name="beforeSuite" finished-at="2025-12-05T15:47:04 IST" duration-ms="148" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:utility.Report@66f57048]" started-at="2025-12-05T15:48:04 IST" name="afterSuite" finished-at="2025-12-05T15:48:04 IST" duration-ms="265" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSuite -->
+      </class> <!-- utility.Report -->
+    </test> <!-- Test1 -->
+  </suite> <!-- Suite -->
+</testng-results>
